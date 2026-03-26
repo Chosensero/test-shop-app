@@ -1,0 +1,136 @@
+@use '@/styles/tokens.scss' as *;
+@use 'sass:color';
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  font-family: $font-base;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid $c-black;
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 800;
+  color: $c-black;
+  letter-spacing: -0.8px;
+  margin: 0;
+}
+
+.count {
+  font-size: 11px;
+  font-weight: 800;
+  color: $c-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 6px 14px;
+  border: 1.5px solid $c-border;
+  border-radius: $radius-pill;
+  background: $c-white;
+}
+
+// Filter Toolbar
+.filterToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.filterBtn {
+  padding: 8px 18px;
+  border-radius: $radius-pill;
+  border: 1.5px solid $c-border;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: $c-muted;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: $c-black;
+    color: $c-black;
+  }
+
+  &.active {
+    background: $c-black;
+    border-color: $c-black;
+    color: $c-white;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+// Skeleton
+$shimmer-gradient: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+
+.skeleton {
+  border-radius: $radius-card;
+  overflow: hidden;
+  border: 1.5px solid $c-border;
+  background: $c-white;
+}
+
+.skeletonImage {
+  aspect-ratio: 1 / 1;
+  background: $shimmer-gradient;
+  background-size: 700px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+.skeletonBody {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skeletonLine {
+  height: 12px;
+  border-radius: 4px;
+  background: $shimmer-gradient;
+  background-size: 700px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+.skeletonLine.title {
+  width: 85%;
+  height: 16px;
+}
+
+.skeletonLine.category {
+  width: 40%;
+  height: 10px;
+}
+
+.skeletonLine.price {
+  width: 30%;
+  height: 20px;
+  margin-top: 4px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
