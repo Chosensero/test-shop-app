@@ -88,7 +88,7 @@ export default function LoginPage() {
         <div className={styles.panel}>
           <div className={styles.panelLogo}>
             <span className={styles.panelName}>
-              Abelohost Shop<span style={{ color: 'var(--c-accent)' }}>.</span>
+              Abelomock Shop<span style={{ color: 'var(--c-accent)' }}>.</span>
             </span>
           </div>
 

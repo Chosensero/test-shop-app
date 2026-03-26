@@ -28,7 +28,7 @@ export const Header = () => {
       <div className={styles.container}>
         <Link href="/" className={styles.logo}>
           <span className={styles.logoName}>
-            Abelohost Shop<span style={{ color: 'var(--c-accent)' }}>.</span>
+            Abelomock Shop<span style={{ color: 'var(--c-accent)' }}>.</span>
           </span>
         </Link>
 

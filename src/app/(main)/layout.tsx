@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Abelohost Shop.',
+  title: 'Abelomock Shop.',
   description: 'Test task for Frontend position',
 };
 
